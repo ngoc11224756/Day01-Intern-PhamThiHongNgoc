@@ -22,6 +22,20 @@ Vingroup hoạt động xoay quanh **3 trụ cột chiến lược chính**:
 | **GSM** (*Xanh SM / Green SM*) | Giao thông vận tải xanh | Công ty Cổ phần Di chuyển Xanh và Thông minh (do Chủ tịch Phạm Nhật Vượng sáng lập, gắn kết chặt chẽ với hệ sinh thái Vingroup), kinh doanh dịch vụ vận tải & cho thuê xe thuần điện 100% VinFast. | - **Xanh SM Taxi** (taxi ô tô điện)<br>- **Xanh SM Bike** (xe ôm công nghệ bằng xe máy điện)<br>- **Xanh Express** (giao hàng nhanh bằng xe máy điện)<br>- **Green SM Platform** (nền tảng kết nối đối tác tài xế xe điện VinFast)<br>- Cho thuê ô tô/xe máy điện và dịch vụ vận tải doanh nghiệp/đưa đón sân bay |
 | **Vinschool** | Thiện nguyện xã hội (Giáo dục) | Hệ thống giáo dục liên cấp từ Mầm non đến Trung học Phổ thông (K-12) hoạt động theo mô hình không vì lợi nhuận. | - Chương trình giáo dục liên cấp (Mầm non, Tiểu học, THCS, THPT)<br>- Hệ Chuẩn Vinschool và Hệ Nâng cao (tích hợp chương trình quốc tế Cambridge)<br>- Các chương trình phát triển năng lực toàn diện, kỹ năng số, ngoại ngữ và tư vấn du học |
 
+## 2.1. Các công ty con công nghệ & đơn vị mở rộng tiêu biểu khác
+
+| Đơn vị | Trụ cột / Lĩnh vực | Hoạt động kinh doanh chính | Sản phẩm & Dịch vụ tiêu biểu |
+| :--- | :--- | :--- | :--- |
+| **VinSmart Future (VSF)** | Công nghệ – Nền tảng số | Thành lập 09/2025, xây dựng nền tảng công nghệ hợp nhất (hạ tầng, dữ liệu, AI, ứng dụng) cho toàn hệ sinh thái Vingroup và đối tác. | - **Siêu ứng dụng V-App** (tích hợp một chạm các dịch vụ Vingroup, tích điểm VPoint, trợ lý AI)<br>- Hạ tầng dữ liệu, bảo mật, định danh chung và nền tảng AI/Big Data dùng chung |
+| **VinRobotics** | Công nghệ – Công nghiệp (Robot) | Nghiên cứu, phát triển, sản xuất và chuyển giao robot công nghiệp và giải pháp tự động hóa thông minh. | - Robot công nghiệp phục vụ nhà máy, kho xưởng (ứng dụng tại VinFast và doanh nghiệp ngoài)<br>- Giải pháp tự động hóa tối ưu dây chuyền sản xuất |
+| **VinMotion** | Công nghệ – Công nghiệp (Robot AI) | Nghiên cứu và phát triển robot hình người (Humanoid Robot) tích hợp công nghệ Physical AI. | - Robot hình người đa năng thế hệ mới ứng dụng trong dịch vụ, đời sống và sản xuất |
+| **VinBigData** | Công nghệ (AI & Big Data) | Cung cấp các giải pháp Trí tuệ nhân tạo và Dữ liệu lớn. | - Trợ lý ảo tiếng Việt **ViVi**, nền tảng AI **VinBase**, giải pháp hình ảnh y tế thông minh |
+| **VinHMS** | Công nghệ (Hospitality Tech) | Cung cấp phần mềm quản trị và chuyển đổi số cho ngành khách sạn – lưu trú. | - Nền tảng quản trị khách sạn **CiHMS** (PMS, quản lý đặt phòng & vận hành) |
+| **VinCSS** | Công nghệ (An ninh mạng) | Nghiên cứu và cung cấp giải pháp bảo mật, xác thực mạnh không mật khẩu. | - Hệ sinh thái xác thực **Passwordless (FIDO2)**, dịch vụ an ninh mạng doanh nghiệp & ô tô |
+| **V-Green** | Hạ tầng giao thông xanh | Đầu tư, xây dựng và vận hành mạng lưới trạm sạc xe điện công cộng toàn cầu. | - Mạng lưới trạm sạc xe điện công cộng và mô hình nhượng quyền trạm sạc |
+| **VinUni** | Thiện nguyện xã hội (Đại học) | Đại học tư thục tinh hoa, phi lợi nhuận hợp tác với Cornell & Penn. | - Chương trình đào tạo Đại học & Sau đại học (Kinh doanh, Kỹ thuật – KHMT, Khoa học Sức khỏe...) |
+| **Vincom Retail** | Thương mại – Dịch vụ (Bán lẻ) | Phát triển và vận hành hệ thống trung tâm thương mại lớn nhất Việt Nam. | - Hệ thống **Vincom Center, Vincom Mega Mall, Vincom Plaza, Vincom+** |
+
 ---
 
 ## 3. Điểm đặc trưng của Hệ sinh thái Vingroup
